@@ -291,3 +291,4 @@ C:\Users\hp\Desktop\Asp.net Core 2024-07D\Asp.net Core 2024-07D\obj\Debug\net8.0
 C:\Users\hp\Desktop\Asp.net Core 2024-07D\Asp.net Core 2024-07D\obj\Debug\net8.0\Asp.net Core 2024-07D.pdb
 C:\Users\hp\Desktop\Asp.net Core 2024-07D\Asp.net Core 2024-07D\obj\Debug\net8.0\Asp.net Core 2024-07D.genruntimeconfig.cache
 C:\Users\hp\Desktop\Asp.net Core 2024-07D\Asp.net Core 2024-07D\obj\Debug\net8.0\ref\Asp.net Core 2024-07D.dll
+C:\Users\hp\Desktop\Asp.net Core 2024-07D\Asp.net Core 2024-07D\obj\Debug\net8.0\Asp.net Core 2024-07D.sourcelink.json

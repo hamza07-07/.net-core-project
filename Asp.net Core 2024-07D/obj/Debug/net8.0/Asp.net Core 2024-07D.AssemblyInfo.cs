@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Asp.net Core 2024-07D")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+399ff9d574ddb1c2c9cbc77de7e48f6e262aca82")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b504b224a4fd803b9e6245c41869899ffc1e34ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Asp.net Core 2024-07D")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Asp.net Core 2024-07D")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
